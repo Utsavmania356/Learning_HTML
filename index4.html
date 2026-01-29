@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <form action="/action.php">
+   
+    <input type="text" placeholder="username">
+    <br/>
+    <input type="password" placeholder="password">
+    <br/>
+    <h5>select your class</h5>
+<label for ="101">
+    <input type="radio" value="classXI" name="class" id="101">classXI
+</label>
+    <br/>
+    <label for="102">
+     <input type="radio" value="classXII" name="class" id="102">classXII
+    </label>
+    <!--label is used because if we  click on text then also the option will be selected, good poor vision power people-->
+    <br/> 
+    <h5> select your fav subject</h5>
+    <label for="maths">
+        <input type="checkbox" value="maths" id="101">maths
+<br/>
+
+    </label>
+      <label for="physics">
+        <input type="checkbox" value="maths" id="102">physics
+<br/>
+    </label>
+      <label for="chemistry">
+        <input type="checkbox" value="maths" id="103">chemistry
+
+    </label>
+    <br/>
+    <h5>select your city</h5>
+<select name="City" >
+    <option value="Delhi">Delhi</option>
+     <option value="Mumbai">Mumbai</option>
+      <option value="Bengaluru">Bengaluru</option>
+</select>
+<br><br>
+    <textarea name="Feedback" id="101" placeholder="Please add Feedback">Feedback
+
+</textarea>
+<input type="submit" value="submit">
+
+ </form>   
+</body>
+</html>
